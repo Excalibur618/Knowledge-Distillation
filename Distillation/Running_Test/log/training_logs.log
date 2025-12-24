@@ -1,0 +1,87 @@
+All train and test data will be saved in:  ./Running_Test
+----------------------------------
+Begin Time:  2025-04-28 16:42:46
+--------------args----------------
+seed                 3407
+gpu_id               1
+model                MobileVit_IQA
+backbone             vit_base_patch8_224
+mal_num              3
+dataset              livec
+loss                 MSE
+lr                   1e-05
+weight_decay         1e-05
+batch_size           8
+epochs               100
+T_max                50
+eta_min              0
+save_path            ./Running_Test
+teacher_pkl          None
+----------------------------------
+Train idx:  [324, 319, 120, 1124, 212, 660, 823, 588, 43, 23]
+Test idx:  [915, 502, 265, 1087, 1117, 1139, 449, 477, 410, 476]
+Traning data number:  930
+Testing data number:  232
+Loading MobileVit_IQA...
+----------------------------------
+Epoch	Train_Loss	Train_KRCC	Train_SROCC	Train_PLCC	Test_KRCC	Test_SROCC	Test_PLCC
+1
+torch.Size([8, 3, 512, 512])
+2.1
+torch.Size([8, 256, 484])
+2
+torch.Size([8, 256, 22, 22])
+1
+torch.Size([8, 3, 512, 512])
+2.1
+torch.Size([8, 256, 484])
+2
+torch.Size([8, 256, 22, 22])
+1
+torch.Size([8, 3, 512, 512])
+2.1
+torch.Size([8, 256, 484])
+2
+torch.Size([8, 256, 22, 22])
+1
+torch.Size([8, 3, 512, 512])
+2.1
+torch.Size([8, 256, 484])
+2
+torch.Size([8, 256, 22, 22])
+1
+torch.Size([8, 3, 512, 512])
+2.1
+torch.Size([8, 256, 484])
+2
+torch.Size([8, 256, 22, 22])
+1
+torch.Size([8, 3, 512, 512])
+2.1
+torch.Size([8, 256, 484])
+2
+torch.Size([8, 256, 22, 22])
+1
+torch.Size([8, 3, 512, 512])
+2.1
+torch.Size([8, 256, 484])
+2
+torch.Size([8, 256, 22, 22])
+1
+torch.Size([8, 3, 512, 512])
+2.1
+torch.Size([8, 256, 484])
+2
+torch.Size([8, 256, 22, 22])
+1
+torch.Size([8, 3, 512, 512])
+2.1
+torch.Size([8, 256, 484])
+2
+torch.Size([8, 256, 22, 22])
+1
+torch.Size([8, 3, 512, 512])
+2.1
+torch.Size([8, 256, 484])
+2
+torch.Size([8, 256, 22, 22])

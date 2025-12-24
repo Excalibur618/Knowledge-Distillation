@@ -1,0 +1,11 @@
+{
+    "livec": ["../shujuku/livec/LIVE_WILD/ChallengeDB_release", 1162],
+    "live": ["../shujuku/live", 29],
+    "kadid": ["../shujuku/kadid10k", 80],
+    "csiq": ["../shujuku/CSIQ", 30],
+    "tid2013": ["../shujuku/tid2013", 25],
+    "koniq10k": ["../shujuku/koniqpic", 10073],
+    "bid": ["/disk1/chenzewen/sciResLife/ALotOfDataset/IQA/BID/ImageDatabase", 586],
+    "spaq": ["../shujuku/SPAQ", 11125],
+    "uhdiqa": ["../shujuku/UHD-IQA-database/UHD-IQA-database", 6073]
+}

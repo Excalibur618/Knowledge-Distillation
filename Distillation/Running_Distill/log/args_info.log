@@ -1,0 +1,17 @@
+--------------args----------------
+seed                	3407
+gpu_id              	0
+model               	MobileVit_IQA
+backbone            	vit_base_patch8_224
+mal_num             	1
+dataset             	livec
+loss                	MSE
+lr                  	0.0001
+weight_decay        	1e-06
+batch_size          	32
+epochs              	50
+T_max               	50
+eta_min             	0
+save_path           	./Running_Distill
+teacher_pkl         	./Running_Test/best_model_5_18.pkl
+----------------------------------
